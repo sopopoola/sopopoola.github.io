@@ -2,6 +2,11 @@
 committees:
   - role: Chair
     committee: Doctoral dissertation committee
+    student: Opetunde Ibitoye
+    title: Large Language Models and Student Learning
+    year: 2027
+  - role: Chair
+    committee: Doctoral dissertation committee
     student: Jones Yeboah
     title: Using natural language techniques to assess user feedback on static analysis tools
     year: 2024
@@ -42,6 +47,15 @@ committees:
     year: 2022
 
 academic:
+  - role: Member, Advisory Council
+    description: University of Cincinnati Center for Teaching and Learning
+    years: 2026-2028
+  - role: Submissions chair
+    description: 28th ACM Annual Conference on Cybersecurity and IT Education (SIGCITE)
+    years: "2027"
+  - role: Program vice-chair
+    description: 27th ACM Annual Conference on Cybersecurity and IT Education (SIGCITE)
+    years: "2026"
   - role: PC Member
     description: 26th ACM Annual Conference on Cybersecurity and IT Education (SIGCITE)
     years: "2025"
@@ -54,6 +68,11 @@ academic:
   - role: PC Member
     description: Models and Evolution Workshop at the ACM/IEEE International Conference on Model Driven Engineering Languages and Systems
     years: 2020-2024
+  - role: Reviewer
+    description: SIGCSE Technical Symposium
+    years: "2027"
+  - role: Reviewer
+    description: ACM Transactions on Computing Education
   - role: Reviewer
     description: International Journal on Software and Systems Modelling
   - role: Reviewer

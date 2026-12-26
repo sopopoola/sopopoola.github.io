@@ -1,6 +1,9 @@
 # Students on the Research Team page. Only `name` is required.
 - group: Doctoral Students
   members:
+    - name: Opetunde Ibitoye
+      project: Large Language Models and Student Learning
+      year: 2027
     - name: Jones Yeboah
       project: Using natural language techniques to assess user feedback on static analysis tools
       year: 2024
