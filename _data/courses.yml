@@ -8,9 +8,18 @@
 - code: IT7001
   title: Graduate Seminar
   description: The IT graduate Seminar is designed to provide opportunities for professional development of graduate students, raise their awareness of various other issues that they may face in their professional careers, and provide opportunities to survey research seminars of their interest.
+- code: IT3048
+  title: Mobile Device Programming
+  description: In this project-based course, students work in groups to build applications for the major mobile platforms using Java or similar programming environments and modern software engineering practices.
 - code: IT3045
   title: Contemporary Programming
   description: This course deals with advanced programming techniques and design issues relating to enterprise-wide development.
+- code: IT3020
+  title: System Analysis and Design
+  description: This course follows the software development life cycle from requirements analysis through to implementation. Students study the methods used at each stage, along with common system paradigms and platform technologies.
+- code: IT2053
+  title: Data Technologies Programming
+  description: This course teaches students to process structured and unstructured data with a contemporary programming language, so that it can be analyzed for patterns and trends. It also introduces data processing workflows.
 - code: IT1090
   title: Computer Programming 1
   description: The course introduces learners to computer programming and problem solving. In this course, students will learn about the basic elements of a computer program. Learners will learn and practice using expressions, repetition and decision-making mechanisms and structures.
