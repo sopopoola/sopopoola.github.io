@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article itemscope itemtype="https://schema.org/BlogPosting">
+  <h1 id="page-title" class="page__title" itemprop="headline">{{ page.title | escape }}</h1>
+  {% include post-date.html date=page.date %}
+  <div itemprop="articleBody">
+{{ content }}
+  </div>
+</article>
+{% include recent-posts.html %}

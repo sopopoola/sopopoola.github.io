@@ -1,0 +1,22 @@
+# Site settings (restart `jekyll serve` after changing this file)
+title: Saheed Popoola
+description: Welcome to the webpage of Saheed Popoola
+url: https://sopopoola.github.io
+baseurl: ""
+author: Saheed Popoola
+timezone: America/New_York
+markdown: kramdown
+
+# Every file in _posts/ uses the post layout and is published at /blog/<title>/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
