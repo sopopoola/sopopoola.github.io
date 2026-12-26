@@ -1,0 +1,119 @@
+# Publications on the Research page. Grouped by year automatically (newest first);
+# within a year, papers appear in the order listed here.
+# Required: title, authors, year. Optional: venue, doi, arxiv, paper, slides.
+
+- title: "Empirical Analysis of Pull Requests for Google Summer of Code"
+  authors: [Saheed Popoola]
+  venue: "In Proceedings of the 26th ACM Annual Conference on Cybersecurity and Information Technology Education (SIGCITE), pp. 247-253"
+  year: 2025
+  doi: "10.1145/3769694.3771151"
+  arxiv: "2412.13120"
+  paper: "/files/GSoC_Paper.pdf"
+  slides: "/files/GSoC_SIGCITE_2025.pdf"
+
+- title: "What do Computing Interns Discuss Online? An Empirical Analysis of Reddit Posts"
+  authors: [Saheed Popoola, Ashwitha Vollem, Kofi Nti]
+  venue: "In Proceedings of the 26th ACM Annual Conference on Cybersecurity and Information Technology Education (SIGCITE), pp. 34-40"
+  year: 2025
+  doi: "10.1145/3769694.3771103"
+  arxiv: "2412.13296"
+  paper: "/files/Reddit_Paper.pdf"
+  slides: "/files/Reddit_Intern_SIGCITE_2025.pdf"
+
+- title: "Driving Factors Behind Adopting Virtual Testbeds for ICS Cybersecurity Education"
+  authors: [Taiwo Akinremi, Joel Appiah, Amir Asadi, Opetunde Ibitoye, Saheed Popoola]
+  venue: "In Proceedings of the 26th ACM Annual Conference on Cybersecurity and Information Technology Education (SIGCITE), pp. 219-225"
+  year: 2025
+  doi: "10.1145/3769694.3771140"
+  paper: "/files/Virtual_Testbeds_Paper.pdf"
+  slides: "/files/Virtual_Testbeds_SIGCITE_2025.pdf"
+
+- title: "Developing and sustaining a student-driven software solutions center—An experience report"
+  authors: [Saheed Popoola, Vineela Kunapareddi, Hazem Said]
+  venue: "In Journal of Systems and Software"
+  year: 2025
+
+- title: "Educators' Perspective on the role of Computational Technology in K-12 Education"
+  authors: [Abdou Fall, Saheed Popoola]
+  venue: "Proceedings of the 25th Annual Conference on Information Technology Education"
+  year: 2024
+
+- title: "Classifying changes to LabVIEW and simulink models via changeset metrics"
+  authors: [Saheed Popoola, Xin Zhao, Jeff Gray, Antonio Garcia-Dominguez]
+  venue: "Innovations in Systems and Software Engineering"
+  year: 2024
+
+- title: "Uncovering User Concerns and Preferences in Static Analysis Tools: a Topic Modeling Approach"
+  authors: [Jones Yeboah, Saheed Popoola]
+  venue: "2024 2nd International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings). IEEE"
+  year: 2024
+
+- title: "Analyzing User Sentiments Towards Static Analysis Tools: A Study Using User Reviews"
+  authors: [Jones Yeboah, Saheed Popoola]
+  venue: "2024 2nd International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings). IEEE"
+  year: 2024
+
+- title: "Early Detection of Heart Disease Using Machine Learning Algorithm: Performance Analysis and Model Comparison"
+  authors: [Odunayo Gabriel Adepoju, Kevin Jin, Kemi Akanbi, Saheed Popoola]
+  venue: "In 2024 2nd International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings), pp. 1-5. IEEE"
+  year: 2024
+
+- title: "Ask or tell: An empirical study on modeling challenges from LabVIEW community"
+  authors: [Xin Zhao, Gurshan Rai, Saheed Popoola]
+  venue: "Journal of Computer Languages"
+  year: 2024
+
+- title: "Efficacy of static analysis tools for software defect detection on open-source projects"
+  authors: [Jones Yeboah, Saheed Popoola]
+  venue: "International Conference on Computational Science and Computational Intelligence (CSCI). IEEE"
+  year: 2023
+
+- title: "Strategies for Teaching a Large and Technically Diverse Class"
+  authors: [Saheed Popoola, Selena Ramanayake, Sean Wielusz]
+  venue: "Proceedings of the 24th Annual Conference on Information Technology Education"
+  year: 2023
+
+- title: "An Ensemble Learning Voting Technique for Network Intrusion Detection Systems"
+  authors: [Weikang Ding, Saheed Popoola]
+  year: 2023
+
+- title: "Threat actors’ tenacity to disrupt: Examination of major cybersecurity incidents"
+  authors: [Olufunsho Falowo, Saheed Popoola, Josette Riep, Victor A. Adewopo, Jacob Koch]
+  venue: "IEEE Access, vol 10"
+  year: 2022
+
+- title: "Classifying changes to models via changeset metrics"
+  authors: [Saheed Popoola, Xin Zhao, Jeff Gray, Antonio Garcia-Dominguez]
+  venue: "In Proceedings of the 25th International Conference on Model Driven Engineering Languages and Systems: Companion Proceedings, pp. 276-285"
+  year: 2022
+
+- title: "Analyzing model changes with Loupe"
+  authors: [Saheed Popoola, Jeff Gray, Antonio Garcia-Dominguez, Dimitris Kolovos]
+  venue: "In Proceedings of the 25th International Conference on Model Driven Engineering Languages and Systems: Companion Proceedings, pp. 519-528"
+  year: 2022
+
+- title: "Artifact Analysis of Smell Evolution and Maintenance Tasks in Simulink Models"
+  authors: [Saheed Popoola, Jeff Gray]
+  venue: "In 2021 ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion, pp. 817-826. IEEE"
+  year: 2021
+
+- title: "Evolution of Bad Smells in LabVIEW Graphical Models"
+  authors: [Saheed Popoola, Xin Zhao, Jeff Gray]
+  venue: "In Journal of Object Technology, vol. 20, no. 1"
+  year: 2021
+  doi: "10.5381/jot.2021.20.1.a1"
+
+- title: "A LabVIEW Metamodel for Automated Analysis"
+  authors: [Saheed Popoola, Jeff Gray]
+  venue: "In 2019 International Conference on Computational Science and Computational Intelligence (CSCI), pp. 1127-1132. IEEE"
+  year: 2019
+
+- title: "Modelling as a Service: A Survey of Existing Tools"
+  authors: [Saheed Popoola, Jeffrey Carver, Jeff Gray]
+  venue: "In MDETools Workshop, ACM/IEEE 20th International Conference on Model Driven Engineering Languages and Systems"
+  year: 2017
+
+- title: "EMG: A Domain-Specific Transformation Language for Synthetic Model Generation"
+  authors: [Saheed Popoola, Dimitrios Kolovos, Horacio Rodriguez]
+  venue: "In 9th International Conference on Model Transformation (ICMT)"
+  year: 2016

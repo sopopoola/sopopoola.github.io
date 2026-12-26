@@ -1,0 +1,11 @@
+# Students on the Research Team page. Only `name` is required.
+- group: Doctoral Students
+  members:
+    - name: Jones Yeboah
+      project: Using natural language techniques to assess user feedback on static analysis tools
+      year: 2024
+- group: Masters Students
+  members:
+    - name: Joanna Schmidt
+      project: Enterprise Resource Planning (ERP) software in higher education
+      year: 2025

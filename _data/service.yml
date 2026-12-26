@@ -1,0 +1,76 @@
+# Service page. `committees` lists students; the other groups list roles.
+committees:
+  - role: Chair
+    committee: Doctoral dissertation committee
+    student: Jones Yeboah
+    title: Using natural language techniques to assess user feedback on static analysis tools
+    year: 2024
+  - role: Member
+    committee: Doctoral dissertation committee
+    student: Itodo Cornelius
+    title: A novel framework for the adoption of zero trust security for small, medium, and large scale organizations
+    year: 2024
+  - role: Chair
+    committee: Masters thesis committee
+    student: Joanna Schmidt
+    title: Enterprise Resource Planning (ERP) software in higher education
+    year: 2025
+  - role: Member
+    committee: Masters thesis committee
+    student: Sai Meenakshi Hariharan
+    title: Development of a mHealth Solution for Wellness
+    year: 2024
+  - role: Member
+    committee: Masters thesis committee
+    student: Joshua Berkoh
+    title: The application of open-source intelligence on criminal investigations
+    year: 2024
+  - role: Member
+    committee: Masters thesis committee
+    student: Fidelis Alu
+    title: Artificial Intelligence bias in human-facing systems for space exploration
+    year: 2023
+  - role: Member
+    committee: Masters thesis committee
+    student: Ahmad Abdulquadir
+    title: Usability Study of Canvas learning Management Systems
+    year: 2022
+  - role: Member
+    committee: Masters thesis committee
+    student: Opeyemi Abdulsalam
+    title: Development of a technology intervention for compassion cultivation during transition to parenthood
+    year: 2022
+
+academic:
+  - role: PC Member
+    description: 26th ACM Annual Conference on Cybersecurity and IT Education (SIGCITE)
+    years: "2025"
+  - role: PC Member
+    description: Artifact Evaluation at the ACM/IEEE International Conference on Model Driven Engineering Languages and Systems
+    years: 2024-2025
+  - role: PC Member
+    description: International Conference on Information Reuse and Integration for Data Science
+    years: 2022-2024
+  - role: PC Member
+    description: Models and Evolution Workshop at the ACM/IEEE International Conference on Model Driven Engineering Languages and Systems
+    years: 2020-2024
+  - role: Reviewer
+    description: International Journal on Software and Systems Modelling
+  - role: Reviewer
+    description: Software and Practice Journal
+  - role: Reviewer
+    description: European Conference on Modelling Foundations and Applications (ECMFA)
+    years: 2017, 2019
+  - role: Reviewer
+    description: ACM/IEEE International Conference on Model Driven Engineering Languages and Systems
+    years: 2018, 2019, 2020
+
+other:
+  - role: Instructor
+    description: University of Cincinnati Early IT Summer Camp
+  - role: Judge and Score Keeper
+    description: University of Alabama Robotics contest for Elementary, middle and high school students
+    years: 2017, 2018, and 2019
+  - role: Camp Instructor
+    description: University of Alabama CS summer camps for middle and high school students
+    years: 2017, 2018, and 2019

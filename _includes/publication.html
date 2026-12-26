@@ -1,0 +1,9 @@
+{%- assign pub = include.pub -%}
+{%- assign names = pub.authors | array_to_sentence_string -%}
+{%- assign mark = pub.title | slice: -1 -%}
+<li>{{ names }}. “{{ pub.title | escape }}{% unless mark == "?" %}.{% endunless %}” {% if pub.venue %}{{ pub.venue | escape }}, {% endif %}{{ pub.year }}.
+{%- if pub.paper %} [<a href="{{ pub.paper | relative_url }}" target="_blank" rel="noopener">Paper</a>]{% endif -%}
+{%- if pub.slides %} [<a href="{{ pub.slides | relative_url }}" target="_blank" rel="noopener">Slides</a>]{% endif -%}
+{%- if pub.doi %} [<a href="https://doi.org/{{ pub.doi }}">DOI</a>]{% endif -%}
+{%- if pub.arxiv %} [<a href="https://arxiv.org/abs/{{ pub.arxiv }}">arXiv</a>]{% endif -%}
+</li>

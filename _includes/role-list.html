@@ -1,0 +1,5 @@
+<ul>
+{%- for item in include.items %}
+  <li>{{ item.role }}. {{ item.description | escape }}{% if item.years %}, {{ item.years }}{% endif %}</li>
+{%- endfor %}
+</ul>

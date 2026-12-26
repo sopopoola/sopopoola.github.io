@@ -1,0 +1,12 @@
+# Top menu, in order
+main:
+  - title: Research and Publications
+    url: /research/
+  - title: Teaching
+    url: /teaching/
+  - title: Service and Awards
+    url: /service/
+  - title: Research Team
+    url: /research-team/
+  - title: Blogs
+    url: /blog/

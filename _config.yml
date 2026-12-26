@@ -1,22 +1,72 @@
-# Site settings (restart `jekyll serve` after changing this file)
+# Site settings. Restart `jekyll serve` after changing this file.
+
+# Theme (pinned; change the version here to upgrade)
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+minimal_mistakes_skin: default
+
+# Site
+locale: en-US
 title: Saheed Popoola
+masthead_title: Home
 description: Welcome to the webpage of Saheed Popoola
 url: https://sopopoola.github.io
 baseurl: ""
-author: Saheed Popoola
+repository: sopopoola/sopopoola.github.io
 timezone: America/New_York
-markdown: kramdown
 
-# Every file in _posts/ uses the post layout and is published at /blog/<title>/
+# Profile shown in the sidebar and on the CV page
+author:
+  name: Saheed Popoola
+  avatar: /assets/images/profile.jpg
+  bio: Assistant Professor, School of Information Technology, University of Cincinnati
+  location: Cincinnati
+  uri: https://sopopoola.github.io
+  email: saheed.popoola@uc.edu
+  twitter: so_popoola
+  linkedin: saheed-popoola-0794598a
+  github: sopopoola
+  cv: /files/Saheed_CV.pdf
+  office: SEC 3419 on the third floor of the SEC building opposite the transport hub
+
+plugins:
+  - jekyll-feed
+  - jekyll-include-cache
+  - jekyll-redirect-from
+  - jekyll-remote-theme
+  - jekyll-sitemap
+
+markdown: kramdown
+permalink: /blog/:title/
+
+tag_archive:
+  type: liquid
+  path: /tags/
+
+sass:
+  style: compressed
+
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+
 defaults:
+  - scope:
+      path: ""
+    values:
+      author_profile: true
+  - scope:
+      path: _pages
+      type: pages
+    values:
+      layout: archive
   - scope:
       path: ""
       type: posts
     values:
-      layout: post
-      permalink: /blog/:title/
-
-exclude:
-  - Gemfile
-  - Gemfile.lock
-  - vendor
+      layout: single
+      show_date: true
+      related: true

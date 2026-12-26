@@ -1,0 +1,4 @@
+# Theme labels that differ from the theme's built-in defaults
+en-US:
+  follow_label: "Follow:"
+  date_label: "Posted:"

@@ -1,0 +1,44 @@
+# sopopoola.github.io
+
+Personal academic website, built with [Jekyll](https://jekyllrb.com) and the
+[Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme.
+GitHub Pages rebuilds the site on every push to `main`.
+
+## Updating content
+
+| To change | Edit |
+|---|---|
+| Publications | `_data/publications.yml` |
+| Courses | `_data/courses.yml` |
+| Committees and service | `_data/service.yml` |
+| Grants, awards, training | `_data/honors.yml` |
+| Students | `_data/team.yml` |
+| Top menu | `_data/navigation.yml` |
+| Sidebar, contact details, theme version | `_config.yml` |
+| Bio | `index.md` |
+| Page introductions | `_pages/` |
+| CV | replace `files/Saheed_CV.pdf` |
+
+### New blog post
+
+Create `_posts/YYYY-MM-DD-my-title.md`; it is published at `/blog/my-title/`.
+
+```markdown
+---
+title: My title
+excerpt: One-line summary for the lists
+tags: [conferences]
+---
+
+Post text in Markdown.
+```
+
+## Running locally
+
+```bash
+bundle install
+bundle exec jekyll serve
+```
+
+Then open <http://localhost:4000>. The build downloads the theme, so it needs
+an internet connection.

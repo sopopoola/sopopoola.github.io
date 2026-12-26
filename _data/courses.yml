@@ -1,0 +1,16 @@
+# Courses on the Teaching page, in display order
+- code: IT7071
+  title: Machine Learning and Data mining for IT
+  description: This course introduces machine learning and data mining techniques. The course focuses on using applied methods and software tools to discover hidden patterns or identify anomalies in the data generated in modern IT networks.
+- code: IT8015
+  title: Research Seminar
+  description: This course is to facilitate the development of incoming doctoral students’ dissertation research ideas and to build community among students and IT faculty’s research areas.
+- code: IT7001
+  title: Graduate Seminar
+  description: The IT graduate Seminar is designed to provide opportunities for professional development of graduate students, raise their awareness of various other issues that they may face in their professional careers, and provide opportunities to survey research seminars of their interest.
+- code: IT3045
+  title: Contemporary Programming
+  description: This course deals with advanced programming techniques and design issues relating to enterprise-wide development.
+- code: IT1090
+  title: Computer Programming 1
+  description: The course introduces learners to computer programming and problem solving. In this course, students will learn about the basic elements of a computer program. Learners will learn and practice using expressions, repetition and decision-making mechanisms and structures.
