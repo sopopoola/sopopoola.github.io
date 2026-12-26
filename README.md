@@ -33,6 +33,21 @@ tags: [conferences]
 Post text in Markdown.
 ```
 
+### Post published on Medium
+
+Create a post file as above, but add a `link` and use a one or two sentence
+summary as the text. The title in the blog list then opens the Medium article.
+
+```markdown
+---
+title: "My title"
+link: https://medium.com/@saheedpopoola/my-title-123456789abc
+tags: [software engineering]
+---
+
+Short summary of the article.
+```
+
 ## Running locally
 
 ```bash

@@ -1,0 +1,19 @@
+---
+layout: archive
+---
+{%- comment -%}
+Replaces the theme's home layout, which lists every post.
+Set `recent_posts` in index.md to change how many are shown.
+{%- endcomment -%}
+{%- assign locale = page.locale | default: site.locale -%}
+{%- assign count = page.recent_posts | default: 4 -%}
+
+{{ content }}
+
+<h3 class="archive__subtitle">{{ site.data.ui-text[locale].recent_posts | default: "Recent Posts" }}</h3>
+
+<div class="entries-list">
+  {% for post in site.posts limit: count %}
+    {% include archive-single.html locale=locale type="list" %}
+  {% endfor %}
+</div>

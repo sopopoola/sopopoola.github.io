@@ -1,8 +1,9 @@
 ---
 layout: home
+recent_posts: 4
 ---
 
-I am an Assistant Professor in the [School of Information Technology](https://cech.uc.edu/schools/it.html){:target="_blank"}, [University of Cincinnati](https://uc.edu/){:target="_blank"}.
+I am an Associate Professor in the [School of Information Technology](https://cech.uc.edu/schools/it.html){:target="_blank"}, [University of Cincinnati](https://uc.edu/){:target="_blank"}.
 I am interested in Software Engineering and Computing Education. My research work includes software evolution and analysis, educational software engineering, software engineering for AI-enabled systems, and AI for education.
 
 I earned my PhD at the University of Alabama, USA and my advisor was [Dr. Jeff Gray](https://gray.cs.ua.edu/){:target="_blank"}, a distinguished member of the ACM and Carnegie professor of the year (Alabama, 2008).
